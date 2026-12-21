@@ -1,0 +1,3 @@
+# Exclude bundled third-party AI agent skills from GitHub Linguist language statistics and PR diffs
+.agents/** linguist-vendored
+.claude/** linguist-vendored
